@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Poker Assistant</string>
+    <string name="start_floating_window">开启悬浮窗</string>
+    <string name="stop_floating_window">关闭悬浮窗</string>
+    <string name="permission_denied">权限被拒绝</string>
+    <string name="overlay_permission_required">需要悬浮窗权限</string>
+    <string name="request_overlay_permission">请求悬浮窗权限</string>
+    <string name="your_hand">你的手牌</string>
+    <string name="table_cards">公共牌</string>
+    <string name="bet_sizes">下注尺码</string>
+    <string name="recommended_action">推荐操作</string>
+    <string name="fold">弃牌</string>
+    <string name="call">跟注</string>
+    <string name="raise">加注</string>
+    <string name="all_in">All-in</string>
+</resources>
